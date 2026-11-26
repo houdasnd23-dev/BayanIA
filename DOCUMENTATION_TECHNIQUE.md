@@ -373,9 +373,6 @@ Les mesures principales présentes dans le projet sont :
 - séparation entre les données relationnelles et l'index vectoriel ;
 - contrôle des routes d'administration.
 
-Les informations sensibles ne doivent jamais être publiées dans le dépôt. Le
-`.gitignore` exclut les fichiers `.env`, les uploads, les dumps et plusieurs
-données générées.
 
 ---
 
@@ -401,8 +398,7 @@ Commandes :
 pytest -v
 ```
 
-> Le nombre de tests annoncé dans le rapport doit toujours correspondre à la
-> dernière exécution réelle du dépôt avant remise finale.
+
 
 ---
 
